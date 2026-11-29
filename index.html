@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulseCode — Cut CI/CD Build Times by Up to 80%</title>
+    <meta
+      name="description"
+      content="Drop-in CI/CD acceleration for GitHub Actions and GitLab CI. Automatically cache dependencies, parallelize jobs, and cut slow build times by up to 80% with zero YAML rewrites."
+    />
+    <meta
+      name="keywords"
+      content="CI/CD acceleration, GitHub Actions cache, faster builds, GitLab CI runner, DevOps automation, YAML optimizer, PulseCode"
+    />
+    <meta name="author" content="PulseCode" />
+    <meta name="theme-color" content="#090d16" />
+    <link rel="canonical" href="https://pulsecode.dev/" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:url" content="https://pulsecode.dev/" />
+    <meta property="og:site_name" content="PulseCode" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="PulseCode — Cut CI/CD Build Times by Up to 80%" />
+    <meta
+      property="og:description"
+      content="Drop-in CI/CD acceleration for GitHub Actions and GitLab CI. Automatically cache dependencies, parallelize jobs, and cut slow build times by up to 80% with zero YAML rewrites."
+    />
+    <meta property="og:image" content="https://pulsecode.dev/og-image.svg" />
+    <meta property="og:image:type" content="image/svg+xml" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="PulseCode — 464s → 68s (-85% Build Time) Zero-Config CI/CD Acceleration"
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://pulsecode.dev/" />
+    <meta name="twitter:title" content="PulseCode — Cut CI/CD Build Times by Up to 80%" />
+    <meta
+      name="twitter:description"
+      content="Drop-in CI/CD acceleration for GitHub Actions and GitLab CI. Automatically cache dependencies, parallelize jobs, and cut slow build times by up to 80% with zero YAML rewrites."
+    />
+    <meta name="twitter:image" content="https://pulsecode.dev/og-image.svg" />
+    <meta
+      name="twitter:image:alt"
+      content="PulseCode — 464s → 68s (-85% Build Time) Zero-Config CI/CD Acceleration"
+    />
+
+    <!-- Structured Data: SoftwareApplication & FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "PulseCode",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Cloud, Linux, macOS",
+        "url": "https://pulsecode.dev",
+        "description": "Drop-in CI/CD acceleration for GitHub Actions and GitLab CI. Automatically cache dependencies, parallelize jobs, and cut slow build times by up to 80% with zero YAML rewrites.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Hobby",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Up to 3 team members, 500 CI build minutes per month, and standard GitHub integration."
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "39",
+            "priceCurrency": "USD",
+            "description": "Up to 20 team members, 10,000 CI build minutes per month, Semantic Security Bot, and YAML Bottleneck Analyzer."
+          },
+          {
+            "@type": "Offer",
+            "name": "Enterprise",
+            "price": "159",
+            "priceCurrency": "USD",
+            "description": "Unlimited team members and CI build minutes with dedicated bare-metal runners, SSO/SAML, and 24/7 SLA."
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does PulseCode integrate with GitHub and GitLab?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PulseCode connects via native GitHub Apps and GitLab webhooks in under 60 seconds. Once authorized, push and pull-request events trigger isolated builds automatically with zero manual webhook wiring."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is source code and build environment data isolated?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. PulseCode is SOC2 Type II and ISO 27001 certified. Every pipeline step executes inside an ephemeral Firecracker microVM destroyed immediately after completion, and private repositories are never used for model training."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I migrate existing GitHub Actions workflows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. PulseCode parses standard `.github/workflows/*.yml` definitions directly and flags serial bottlenecks, missing dependency caches, and shard opportunities inside the YAML Analyzer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do ephemeral preview environments work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every pull request provisions an isolated preview route over TLS with scoped environment variables and teardown upon merge or branch deletion."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if a workspace exceeds monthly build minutes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Active pipelines are never aborted mid-run. Workspace admins receive threshold alerts and can enable burst compute at $0.008/minute or adjust tier limits instantly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you support self-hosted or air-gapped enterprise runners?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Enterprise plans support private VPC runners across AWS, GCP, Azure, or on-premise Kubernetes clusters with mTLS control-plane peering."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('pulsecode-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = saved === 'dark' || ((saved === 'system' || !saved) && prefersDark);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            document.documentElement.style.colorScheme = 'dark';
+          } else {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.style.colorScheme = 'light';
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

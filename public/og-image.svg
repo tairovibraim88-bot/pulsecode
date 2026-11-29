@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-opacity="0.35" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="630" fill="#090d16" />
+  <rect width="1200" height="630" fill="url(#grid)" />
+
+  <!-- Outer Frame -->
+  <rect x="36" y="36" width="1128" height="558" rx="20" fill="#0d131f" stroke="#1e293b" stroke-width="2" />
+
+  <!-- Brand Header -->
+  <rect x="84" y="84" width="48" height="48" rx="12" fill="#111927" stroke="#2563eb" stroke-width="2" />
+  <path d="M93 109H100L104.5 97L111 118L116 106L119 109H123" stroke="#60a5fa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="148" y="117" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.02em">PulseCode</text>
+
+  <!-- Status Chip -->
+  <rect x="880" y="90" width="236" height="36" rx="8" fill="#0f291e" stroke="#10b981" stroke-opacity="0.5" stroke-width="1.5" />
+  <circle cx="904" cy="108" r="5" fill="#10b981" />
+  <text x="920" y="113" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" letter-spacing="0.06em">ZERO-CONFIG CI/CD</text>
+
+  <!-- Main Title -->
+  <text x="84" y="212" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.03em">Cut CI/CD builds by up to 80%</text>
+  <text x="84" y="256" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="400">Drop-in acceleration for GitHub Actions &amp; GitLab CI without rewriting YAML.</text>
+
+  <!-- Telemetry Comparison Panel -->
+  <rect x="84" y="300" width="1032" height="196" rx="16" fill="#111827" stroke="#1e293b" stroke-width="2" />
+
+  <!-- Left KPI -->
+  <text x="124" y="346" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="600" letter-spacing="0.08em">MEASURED PIPELINE SPEEDUP</text>
+  <text x="124" y="406" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="48" font-weight="700">464s → 68s</text>
+  <rect x="124" y="428" width="230" height="36" rx="8" fill="#052e16" stroke="#10b981" stroke-opacity="0.6" stroke-width="1.5" />
+  <text x="144" y="452" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">-85% Build Time</text>
+
+  <!-- Right Latency Bars -->
+  <text x="560" y="352" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600">Default Runner (Uncached)</text>
+  <text x="1070" y="352" fill="#f87171" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" text-anchor="end">464s · $0.42/run</text>
+  <rect x="560" y="366" width="510" height="22" rx="6" fill="#1e293b" />
+  <rect x="560" y="366" width="475" height="22" rx="6" fill="#ef4444" fill-opacity="0.85" />
+
+  <text x="560" y="430" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600">PulseCode Cache + ARM64</text>
+  <text x="1070" y="430" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" text-anchor="end">68s · $0.06/run</text>
+  <rect x="560" y="444" width="510" height="22" rx="6" fill="#1e293b" />
+  <rect x="560" y="444" width="74" height="22" rx="6" fill="#10b981" />
+
+  <!-- Footer Strip -->
+  <text x="84" y="552" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="600">Zero-Config CI/CD Acceleration · pulsecode.dev</text>
+  <text x="1116" y="552" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="500" text-anchor="end">SOC2 Type II · ISO 27001 · 99.99% SLA</text>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "PulseCode - Developer Workflow Platform",
+  "description": "Production-grade developer workflow platform with interactive CI preview, intelligent bottlenecks analyzer, and automated preview environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
